@@ -342,7 +342,8 @@ def render():
     for flights that need the edges of the quiet window. Every entry (a takeoff, a landing or an "airborne nearby"
     entry) shows the calendar date on which it happened. The recorded hours run from 10:00 pm on one day to
     8:30 am on the next, so one night\'s entries carry two dates. Context for night operations: the district\'s own
-    <a href="https://pilots.truckeetahoeairport.com/fuel.html">fuel service hours</a> are 7:00 am to
+    <a href="https://pilots.truckeetahoeairport.com/fuel.html">fuel service hours</a>
+    (<a href="https://web.archive.org/web/20250422132725/https://pilots.truckeetahoeairport.com/fuel.html">archived</a>) are 7:00 am to
     7:00 pm, with after-hours fueling available by arrangement. Per-aircraft tallies and a full log for every tail
     number are on the <a href="operators.html">operators page</a>. Quiet-hours activity is listed
     flight by flight below, air ambulances and other working flights included.

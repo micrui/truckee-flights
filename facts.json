@@ -87,13 +87,14 @@
       "status": "verified",
       "sources": [
         "https://truckeetahoeairport.com/administration/finance",
+        "https://web.archive.org/web/20260807220907/https://truckeetahoeairport.com/administration/finance",
         "https://truckeetahoeairport.com/documents/915-ttad_audit_report_2023-pdf",
         "https://truckeetahoeairport.com/board_meetings/368/view_file?file=tab+09b+-+ttad+historic+and+approved+budget+summary+v3.pdf"
       ],
       "method": "primary-document",
-      "checked": "2026-08-10",
+      "checked": "2026-12-01",
       "pages": ["docs/financials.html", "docs/history.html"],
-      "notes": ""
+      "notes": "2026-12-01: the finance page has answered 404 since at least the November sweep while the homepage navigation still links it; an August 2026 Wayback snapshot link now sits beside the citation on both pages. Original URL kept in case the site's content system recovers. The audit and budget PDFs still serve."
     },
     {
       "id": "budget-tax-receipts-trend-2020-2024",
@@ -200,12 +201,13 @@
       "status": "verified",
       "sources": [
         "https://www.faa.gov/airports/aip/grant_assurances",
-        "https://truckeetahoeairport.com/current-projects/fly-quiet"
+        "https://truckeetahoeairport.com/current-projects/fly-quiet",
+        "https://web.archive.org/web/20260715135316/https://truckeetahoeairport.com/current-projects/fly-quiet"
       ],
       "method": "primary-document",
-      "checked": "2026-08-10",
+      "checked": "2026-12-01",
       "pages": ["docs/index.html", "docs/financials.html", "docs/study-2026-08-dawn.html"],
-      "notes": ""
+      "notes": "2026-12-01: the Fly Quiet page has answered 404 since at least the November sweep while the homepage navigation still links it; a July 2026 Wayback snapshot is recorded here and linked beside the citation on index.html. Original URL kept in case the site's content system recovers."
     },
     {
       "id": "fy2023-net-position-and-cash",
@@ -753,11 +755,14 @@
       "id": "fly-safe-2024",
       "claim": "After the 2021 accident the district posted the FAA's safety alert on visual approaches, and in 2024 launched FLY SAFE, paying hangar credits and instructor reimbursements for recurrent pilot training.",
       "status": "sourced",
-      "sources": ["https://truckeetahoeairport.com/current-projects/fly-safe"],
+      "sources": [
+        "https://truckeetahoeairport.com/current-projects/fly-safe",
+        "https://web.archive.org/web/20260715131723/https://truckeetahoeairport.com/current-projects/fly-safe"
+      ],
       "method": "primary-document",
-      "checked": "2026-08-10",
+      "checked": "2026-12-01",
       "pages": ["docs/safety.html"],
-      "notes": ""
+      "notes": "2026-12-01: the FLY SAFE page has answered 404 since at least the November sweep while the homepage navigation still links it; a July 2026 Wayback snapshot link now sits beside the citation. Original URL kept in case the site's content system recovers."
     },
     {
       "id": "ga-fatal-rate-trend",
@@ -827,11 +832,14 @@
       "id": "fly-quiet-voluntary-curfew",
       "claim": "The airport's Fly Quiet program asks all aircraft not to fly between 10:00 pm and 7:00 am; the request is voluntary, backed by lease incentives rather than enforcement, and includes Shoulder Hour Protocols for flights needing the edges of the window.",
       "status": "verified",
-      "sources": ["https://truckeetahoeairport.com/current-projects/fly-quiet"],
+      "sources": [
+        "https://truckeetahoeairport.com/current-projects/fly-quiet",
+        "https://web.archive.org/web/20260715135316/https://truckeetahoeairport.com/current-projects/fly-quiet"
+      ],
       "method": "primary-document",
-      "checked": "2026-08-10",
+      "checked": "2026-12-01",
       "pages": ["docs/index.html", "docs/study-2026-08-dawn.html"],
-      "notes": ""
+      "notes": "2026-12-01: the Fly Quiet page has answered 404 since at least the November sweep while the homepage navigation still links it; a July 2026 Wayback snapshot is recorded here and linked beside the citation on index.html. Original URL kept in case the site's content system recovers."
     },
     {
       "id": "adsb-exchange-coverage",
